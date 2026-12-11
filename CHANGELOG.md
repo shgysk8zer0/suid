@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.0.1] - 2026-12-11
+
+### Changed
+- Update node & npm
+- Harden security
+
 ## [v1.0.0] - 2024-12-13
 
 Initial Release
